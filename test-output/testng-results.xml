@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-10T13:07:19 IST" name="Default suite" finished-at="2026-11-10T13:07:33 IST" duration-ms="14569">
+    <groups>
+    </groups>
+    <test started-at="2026-11-10T13:07:19 IST" name="Default test" finished-at="2026-11-10T13:07:33 IST" duration-ms="14569">
+      <class name="logouttestdetails.pkg.LogoutEnvdetails">
+        <test-method is-config="true" signature="preProcessor()[pri:0, instance:logouttestdetails.pkg.LogoutEnvdetails@441772e]" started-at="2026-11-10T13:07:19 IST" name="preProcessor" finished-at="2026-11-10T13:07:25 IST" duration-ms="5930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preProcessor -->
+        <test-method signature="testLoginAndLogout()[pri:0, instance:logouttestdetails.pkg.LogoutEnvdetails@441772e]" started-at="2026-11-10T13:07:25 IST" name="testLoginAndLogout" finished-at="2026-11-10T13:07:33 IST" duration-ms="8067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginAndLogout -->
+        <test-method is-config="true" signature="postProcessor()[pri:0, instance:logouttestdetails.pkg.LogoutEnvdetails@441772e]" started-at="2026-11-10T13:07:33 IST" name="postProcessor" finished-at="2026-11-10T13:07:33 IST" duration-ms="443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postProcessor -->
+      </class> <!-- logouttestdetails.pkg.LogoutEnvdetails -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
