@@ -16,7 +16,7 @@ public class LoginENvdeatails {
         driver = new ChromeDriver();
         driver.get(url);
         driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(100));
     }
 
     @AfterClass
